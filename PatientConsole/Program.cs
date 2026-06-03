@@ -53,7 +53,7 @@ internal class Program
 
         // Display only the first 10 records
         // Imagine these 1000 records being used for testing
-        foreach (var patient in patients.Take(10))
+        foreach (var patient in patients.Take(20))
         {
             Console.WriteLine("This is the change for second commit in git");
             string json = JsonConvert.SerializeObject(patient, Formatting.Indented);
@@ -61,6 +61,7 @@ internal class Program
         }
 
         Console.WriteLine();
-        Console.WriteLine("Remaining 990 records were generated but not displayed.");
+        Console.WriteLine("Remaining 980 records were generated but not displayed.");
+        
     }
 }
