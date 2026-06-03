@@ -55,6 +55,7 @@ internal class Program
         // Imagine these 1000 records being used for testing
         foreach (var patient in patients.Take(10))
         {
+            Console.WriteLine("This is the change for second commit in git");
             string json = JsonConvert.SerializeObject(patient, Formatting.Indented);
             Console.WriteLine(json);
         }
